@@ -17,7 +17,7 @@ Enter the patient's details below and click **Predict** to see the results.
 @st.cache_resource
 def load_model():
     try:
-        model = joblib.load("C:/Users/kanis/Videos/final project/heart_disease_rf_model.joblib")  # FIXED LINE
+        model = joblib.load("C:/Users/kanis/Videos/final project/heart_disease_rf_model.pblib")  # FIXED LINE
         return model
     except Exception as e:
         st.error(f"Error loading model: {e}")
