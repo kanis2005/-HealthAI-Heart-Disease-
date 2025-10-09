@@ -1,0 +1,4 @@
+# Already included in your existing requirements
+streamlit==1.28.0
+pandas==2.0.3
+numpy==1.24.3
